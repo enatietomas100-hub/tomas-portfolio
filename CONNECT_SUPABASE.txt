@@ -1,0 +1,30 @@
+TOMAS PORTFOLIO — CONNECT TO SUPABASE
+
+A. Add your project credentials
+1. Open supabase-config.js in a text editor.
+2. Replace PASTE_YOUR_PROJECT_URL_HERE with your Supabase Project URL.
+3. Replace PASTE_YOUR_PUBLISHABLE_KEY_HERE with the sb_publishable_... key you copied.
+4. Save the file. Do not put a secret key or database password here.
+
+B. Create the database and media bucket
+1. Open your Supabase project → SQL Editor → New query.
+2. Open supabase_schema.sql from this folder, copy all its contents, and paste into SQL Editor.
+3. Press Run. Confirm it completes without errors.
+
+C. Important account security
+1. In Supabase Authentication settings, turn OFF public sign-ups. Do not allow visitors to create accounts.
+2. Create your own user with the email enatietomas100@gmail.com and a strong password using the Supabase dashboard's user management / invite-user feature.
+3. Only that account's email is allowed by the SQL policies to read visitor messages and manage projects/media.
+4. Do not share the password or any secret/service-role key.
+
+D. Test locally
+The Supabase JavaScript library is loaded from esm.sh, so an internet connection is required. Open the folder through a local web server (not file://) for ES modules to work. A simple option is to upload the files to a GitHub repository and use GitHub Pages or a static hosting provider; configure supabase-config.js before publishing.
+
+WHAT IS CONNECTED IN THIS VERSION
+- Visitor contact form inserts messages into public.visitor_messages.
+- SQL policies let the portfolio owner read messages, while visitors cannot read them.
+- A public portfolio-media storage bucket is created. Public can view media; only the owner account can upload/update/delete.
+- The website checks for assets stored as profile/profile.jpg and uses it when present.
+
+NOT YET INCLUDED
+- The private admin dashboard UI for reading messages, uploading/replacing the profile photo, and managing projects will be the next implementation step. Do not expect the photo-change button or gallery preview to publish files to the cloud yet.
