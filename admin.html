@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080d19" />
+  <title>Portfolio Admin | Tomas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">T</span><span>TOMAS<span class="brand-dot">.</span></span></a><a class="button secondary" href="index.html">View portfolio ↗</a></header>
+  <main class="section admin-section">
+    <p class="eyebrow">PRIVATE AREA / ADMIN</p>
+    <h1>Portfolio <span class="gradient-text">dashboard</span></h1>
+    <p class="section-subtitle">Sign in with the administrator account configured in Supabase.</p>
+    <form id="loginForm" class="message-form admin-form">
+      <label>Email<input name="email" type="email" autocomplete="username" required placeholder="Admin email" /></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" required placeholder="Password" /></label>
+      <button class="button primary" type="submit">Sign in</button>
+    </form>
+    <p class="form-note" id="adminNote" role="status">Only the authorized administrator can manage portfolio files and view visitor messages.</p>
+    <section id="adminTools" hidden>
+      <div class="admin-toolbar"><h2>Manage portfolio content</h2><button class="button secondary" id="signOut" type="button">Sign out</button></div>
+      <h3>Update profile photo</h3>
+      <form id="profileForm" class="message-form admin-form"><label>Choose profile image<input id="profileFile" type="file" accept="image/*" required /></label><button class="button primary" type="submit">Update profile photo</button></form>
+      <h3>Upload project or gallery files</h3>
+      <form id="uploadForm" class="message-form admin-form">
+        <label>Choose files<input id="adminFiles" type="file" multiple required accept="image/*,.pdf,.txt,.zip,.sql,.cxx,.cpp,.h,.hpp,.html,.css,.js,.py,.md,.doc,.docx,.ppt,.pptx,.xlsx,.csv" /></label>
+        <button class="button primary" type="submit">Upload selected files</button>
+      </form>
+      <h2>Published files</h2><div id="adminFileList" class="admin-list"></div>
+      <h2>Visitor messages</h2><div id="messageList" class="admin-list"></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="index.html"><span class="brand-mark">T</span><span>TOMAS<span class="brand-dot">.</span></span></a><p>Private portfolio management.</p></footer>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>
