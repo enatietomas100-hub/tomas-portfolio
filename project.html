@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080d19" />
+  <title>Project | Tomas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">T</span><span>TOMAS<span class="brand-dot">.</span></span></a>
+    <a class="button secondary" href="index.html#projects">← Back to portfolio</a>
+  </header>
+  <main class="section project-detail">
+    <p class="eyebrow">PROJECT <span id="projectNumber"></span> / DETAILS</p>
+    <h1 id="projectTitle">Project</h1>
+    <p class="project-detail-type" id="projectType"></p>
+    <p class="project-detail-summary" id="projectSummary"></p>
+    <div class="detail-panel">
+      <h2>What this project does</h2>
+      <ul id="projectDetails"></ul>
+      <h2>Technologies</h2>
+      <p id="projectStack"></p>
+      <a class="button primary" id="repoLink" href="https://github.com/enatietomas100-hub?tab=repositories" target="_blank" rel="noopener noreferrer">Browse GitHub repositories ↗</a>
+    </div>
+    <p class="note">Project source links open GitHub. If a project has its own separate repository, add that repository URL to this portfolio for a direct link.</p>
+  </main>
+  <footer><a class="brand" href="index.html"><span class="brand-mark">T</span><span>TOMAS<span class="brand-dot">.</span></span></a><p>Designed to grow with every project.</p><span>© <span id="year"></span> Tomas</span></footer>
+  <script src="project.js"></script>
+</body>
+</html>
